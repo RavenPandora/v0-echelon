@@ -5,7 +5,7 @@ import { Input } from "@/components/ui/input"
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { Label } from "@/components/ui/label"
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+
 
 export default function LoginPage() {
   return (
@@ -41,21 +41,6 @@ export default function LoginPage() {
                     <div className="space-y-2">
                       <Label htmlFor="doctor-password">Contraseña</Label>
                       <Input id="doctor-password" placeholder="••••••••" type="password" required />
-                    </div>
-                    <div className="space-y-2">
-                      <Label htmlFor="specialty">Especialidad</Label>
-                      <Select defaultValue="pediatrics">
-                        <SelectTrigger>
-                          <SelectValue placeholder="Seleccionar especialidad" />
-                        </SelectTrigger>
-                        <SelectContent>
-                          <SelectItem value="pediatrics">Pediatría</SelectItem>
-                          <SelectItem value="cardiology">Cardiología</SelectItem>
-                          <SelectItem value="neurology">Neurología</SelectItem>
-                          <SelectItem value="traumatology">Traumatología</SelectItem>
-                          <SelectItem value="general">Medicina General</SelectItem>
-                        </SelectContent>
-                      </Select>
                     </div>
                     <div className="flex justify-between items-center mt-2">
                       <div className="flex items-center space-x-2">

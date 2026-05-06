@@ -42,24 +42,17 @@ import {
   Scan,
   Beaker,
   Clipboard,
+  Printer,
   PillIcon as Prescription,
   CakeIcon as Cupcake,
   PieChartIcon as Pie,
   CandyIcon as Chocolate,
-  CakeIcon as Cupcake,
-  PieChartIcon as Pie,
-  CandyIcon as Chocolate,
-  CakeIcon as Cupcake,
-  PieChartIcon as Pie,
-  CandyIcon as Chocolate,
-  CakeIcon as Cupcake,
-  PieChartIcon as Pie,
 } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
 import { ScrollArea } from "@/components/ui/scroll-area"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
-import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger, Printer } from "@/components/ui/tooltip"
+import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip"
 
 export default function PediatricProfile() {
   const [date, setDate] = useState<Date>()
