@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ["latin"] })
 export const metadata = {
   title: "Echelon - Plataforma de Registros Médicos Electrónicos",
   description: "Sistema de Registros Médicos Electrónicos para Salud Moderna",
-    generator: 'v0.dev'
+    generator: 'v0.app'
 }
 
 export default function RootLayout({
