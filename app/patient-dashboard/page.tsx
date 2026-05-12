@@ -5,7 +5,7 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
 import PatientHeader from "@/components/patient-header"
 import PatientNav from "@/components/patient-nav"
-import { Calendar, Clock, FileText, MessageSquare, CalendarDays, Search, Plus, Filter } from "lucide-react"
+import { Calendar, Clock, FileText, CalendarDays, Search, Plus, Filter } from "lucide-react"
 import { Input } from "@/components/ui/input"
 
 export default function PatientDashboardPage() {
@@ -102,16 +102,10 @@ export default function PatientDashboardPage() {
               <h1 className="text-2xl font-bold text-slate-800">Bienvenido, {patient.name}</h1>
               <p className="text-slate-500">Aquí puede gestionar su información médica y citas</p>
             </div>
-            <div className="flex flex-wrap gap-2">
-              <Button variant="outline" className="text-sky-700 border-sky-200">
-                <MessageSquare className="h-4 w-4 mr-2" />
-                Mensajes
-              </Button>
-              <Button className="bg-sky-700 hover:bg-sky-800">
-                <CalendarDays className="h-4 w-4 mr-2" />
-                Programar Cita
-              </Button>
-            </div>
+            <Button className="bg-sky-700 hover:bg-sky-800">
+              <CalendarDays className="h-4 w-4 mr-2" />
+              Programar Cita
+            </Button>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
